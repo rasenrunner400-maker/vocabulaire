@@ -1,6 +1,6 @@
 {
  "name": "Julie – Klassenversion",
- "short_name": "Julie",
+ "short_name": "Julie-VHS",
  "lang": "de",
  "start_url": "./index.html",
  "scope": "./",
@@ -28,18 +28,3 @@
   }
  ]
 }{
- "name": "Julie-VHS – Französisch mit Spaß",
- "short_name": "Julie-VHS",
- "lang": "de",
- "start_url": "./index.html",
- "scope": "./",
- "id": "./?klasse",
- "display": "standalone",
- "background_color": "#f4f3fb",
- "theme_color": "#1f3fbf",
- "icons": [
-  {"src": "julie-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-  {"src": "julie-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-  {"src": "julie-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
- ]
-}
